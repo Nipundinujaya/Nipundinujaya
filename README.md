@@ -15,5 +15,5 @@ Status     : Always Learning...|
 </pre>
 
 <p align="center">
-  <img src="Dragon.svg" alt="Binary dragon" width="600">
+  <img src="Assets/Dragon.svg" alt="Binary dragon" width="600">
 </p>
