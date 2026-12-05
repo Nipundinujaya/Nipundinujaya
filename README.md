@@ -1,16 +1,15 @@
-## Hi there 👋
+<h2>whoami</h2>
 
-<!--
-**Nipundinujaya/Nipundinujaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<pre>
+> Loading user profile...
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Name       : D1nuuX
+  
+Role       : Student / Developer / NFT Creator / Junior Pentestor / Artist
+  
+Learning   : Cryptography , Malware Analysis , Osint , Social Engineering
+  
+Age        : - 
+  
+Status     : Always Learning...|
+</pre>
