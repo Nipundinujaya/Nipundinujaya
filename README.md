@@ -1,4 +1,6 @@
-<h2>whoami</h2>
+<p align="center">
+  <img src="Assets/whoami.svg" alt="whoami" width="600">
+</p>
 
 <pre>
 > Loading user profile...
