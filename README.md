@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/whoami.svg" alt="whoami" width="600">
+  <img src="Assets/whoami.svg" alt="whoami" width="100%">
 </p>
 
 <pre>
